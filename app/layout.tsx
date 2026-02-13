@@ -19,7 +19,7 @@ const playfair = Playfair_Display({
 
 export const metadata: Metadata = {
   title: "❤️",
-  description: "Happy Valentine Ya Mia Na Atuuu",
+  description: "❤️",
 };
 
 export default function RootLayout({
